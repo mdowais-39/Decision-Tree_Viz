@@ -220,16 +220,15 @@ metadata:
 
 test_plan:
   current_focus:
-    - "Hero Section"
-    - "Example Scenarios Section"
-    - "Interactive Playground Section"
-    - "D3.js Decision Tree Visualization"
-    - "Key Concepts Section"
-    - "Footer Section"
+    - "NEW Interactive Decision Journey Feature"
+    - "Animated Tree Visualization Component"
+    - "Interactive Decision Maker Component"
   stuck_tasks: []
-  test_all: true
-  test_priority: "high_first"
+  test_all: false
+  test_priority: "critical_first"
 
 agent_communication:
   - agent: "testing"
     message: "Starting comprehensive testing of Decision Tree Learning App. Will test all sections systematically, focusing on interactive elements and D3 visualizations as core features."
+  - agent: "testing"
+    message: "UPDATED FOCUS: Prioritizing NEW Interactive Decision Journey feature testing as requested. This includes level-by-level tree growth, animated D3.js visualization, path highlighting, 5 scenarios, decision completion flow, and start over functionality."

@@ -105,53 +105,89 @@
 user_problem_statement: "Test the Decision Tree Learning App thoroughly"
 
 frontend:
+  - task: "NEW Interactive Decision Journey Feature"
+    implemented: true
+    working: "NA"
+    file: "/app/frontend/src/components/InteractiveLearning.jsx"
+    stuck_count: 0
+    priority: "critical"
+    needs_retesting: true
+    status_history:
+      - working: "NA"
+        agent: "testing"
+        comment: "PRIORITY TESTING: New Interactive Decision Journey feature with level-by-level tree growth, path highlighting, 5 scenarios (Weather, Fruit, Transport, Shopping, Study), animated D3.js visualization, decision completion flow, and start over functionality"
+
+  - task: "Animated Tree Visualization Component"
+    implemented: true
+    working: "NA"
+    file: "/app/frontend/src/components/AnimatedTreeVisualization.jsx"
+    stuck_count: 0
+    priority: "critical"
+    needs_retesting: true
+    status_history:
+      - working: "NA"
+        agent: "testing"
+        comment: "Core component for Interactive Decision Journey - D3.js animations, node growth, path highlighting, pulsing effects, stroke-dasharray animations"
+
+  - task: "Interactive Decision Maker Component"
+    implemented: true
+    working: "NA"
+    file: "/app/frontend/src/components/InteractiveDecisionMaker.jsx"
+    stuck_count: 0
+    priority: "critical"
+    needs_retesting: true
+    status_history:
+      - working: "NA"
+        agent: "testing"
+        comment: "Decision logic component - handles tree state, decision path tracking, completion detection, reset functionality, progress display"
+
   - task: "Hero Section"
     implemented: true
     working: "NA"
     file: "/app/frontend/src/components/Hero.jsx"
-    stuck_count: 0
-    priority: "high"
-    needs_retesting: true
-    status_history:
-      - working: "NA"
-        agent: "testing"
-        comment: "Initial testing required - verify hero section loads with title, CTA buttons are clickable, smooth scroll works, and animated background elements are visible"
-
-  - task: "Example Scenarios Section"
-    implemented: true
-    working: "NA"
-    file: "/app/frontend/src/components/ExampleScenarios.jsx"
-    stuck_count: 0
-    priority: "high"
-    needs_retesting: true
-    status_history:
-      - working: "NA"
-        agent: "testing"
-        comment: "Initial testing required - verify all 5 tabs, tab switching, D3.js visualization, node interactivity, info panel, and legend"
-
-  - task: "Interactive Playground Section"
-    implemented: true
-    working: "NA"
-    file: "/app/frontend/src/components/InteractivePlayground.jsx"
-    stuck_count: 0
-    priority: "high"
-    needs_retesting: true
-    status_history:
-      - working: "NA"
-        agent: "testing"
-        comment: "Initial testing required - verify template loading, simulation functionality, reset functionality, and empty state"
-
-  - task: "Key Concepts Section"
-    implemented: true
-    working: "NA"
-    file: "/app/frontend/src/components/KeyConcepts.jsx"
     stuck_count: 0
     priority: "medium"
     needs_retesting: true
     status_history:
       - working: "NA"
         agent: "testing"
-        comment: "Initial testing required - verify all 6 concept cards and comparison section"
+        comment: "Secondary priority - verify hero section loads with title, CTA buttons are clickable, smooth scroll works, and animated background elements are visible"
+
+  - task: "Example Scenarios Section"
+    implemented: true
+    working: "NA"
+    file: "/app/frontend/src/components/ExampleScenarios.jsx"
+    stuck_count: 0
+    priority: "medium"
+    needs_retesting: true
+    status_history:
+      - working: "NA"
+        agent: "testing"
+        comment: "Secondary priority - verify all 5 tabs, tab switching, D3.js visualization, node interactivity, info panel, and legend"
+
+  - task: "Interactive Playground Section"
+    implemented: true
+    working: "NA"
+    file: "/app/frontend/src/components/InteractivePlayground.jsx"
+    stuck_count: 0
+    priority: "medium"
+    needs_retesting: true
+    status_history:
+      - working: "NA"
+        agent: "testing"
+        comment: "Secondary priority - verify template loading, simulation functionality, reset functionality, and empty state"
+
+  - task: "Key Concepts Section"
+    implemented: true
+    working: "NA"
+    file: "/app/frontend/src/components/KeyConcepts.jsx"
+    stuck_count: 0
+    priority: "low"
+    needs_retesting: true
+    status_history:
+      - working: "NA"
+        agent: "testing"
+        comment: "Lower priority - verify all 6 concept cards and comparison section"
 
   - task: "Footer Section"
     implemented: true
@@ -163,19 +199,19 @@ frontend:
     status_history:
       - working: "NA"
         agent: "testing"
-        comment: "Initial testing required - verify footer presence, branding, links, and social media icons"
+        comment: "Lower priority - verify footer presence, branding, links, and social media icons"
 
   - task: "D3.js Decision Tree Visualization"
     implemented: true
     working: "NA"
     file: "/app/frontend/src/components/DecisionTreeVisualization.jsx"
     stuck_count: 0
-    priority: "high"
+    priority: "low"
     needs_retesting: true
     status_history:
       - working: "NA"
         agent: "testing"
-        comment: "Initial testing required - verify D3.js renders correctly, blue decision nodes, green leaf nodes, node interactivity, and animations"
+        comment: "Lower priority - verify D3.js renders correctly, blue decision nodes, green leaf nodes, node interactivity, and animations"
 
 metadata:
   created_by: "testing_agent"

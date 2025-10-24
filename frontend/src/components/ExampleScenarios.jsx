@@ -358,10 +358,10 @@ const ExampleScenarios = () => {
           className="text-center mb-12"
         >
           <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold font-display mb-4">
-            Real-Life <span className="text-gradient">Decision Trees</span>
+            Explore <span className="text-gradient">Full Trees</span>
           </h2>
           <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
-            Click on any node to explore. Watch how decisions flow through the tree.
+            See complete decision trees at once. Click nodes to explore the entire structure.
           </p>
         </motion.div>
 
